@@ -1,3 +1,4 @@
 * text=auto eol=lf
 samples/*.csv -text
 data/*.csv -text
+vendor/light/** -text
